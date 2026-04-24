@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginTop="20dp"
+    android:padding="16dp"
+    android:paddingBottom="15dp"
+    android:background="#EDE8D0"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <Spinner
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:paddingTop="10dp"
+        android:layout_marginTop="25dp"
+        android:fontFamily="@font/srotoneregular"
+        android:id="@+id/spinner_sexo"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:textSize="20sp"
+        android:textColor="@color/black"
+        android:maxLength="3"
+        android:digits="0123456789"
+        android:padding="8dp"
+        android:fontFamily="@font/srotoneregular"
+        android:hint="Digite sua idade"
+        android:layout_marginTop="15dp"
+        android:id="@+id/editTextIdade"
+        android:inputType="number"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:backgroundTint="@android:color/holo_blue_dark"
+        android:textColor="@android:color/white"
+        android:fontFamily="@font/srotoneregular"
+        android:textSize="20sp"
+        android:text="Calcular"
+        android:drawableRight="@drawable/iccalculadora"
+        android:layout_marginTop="15dp"
+        android:id="@+id/buttonCalcular"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:gravity="center_horizontal"
+        android:backgroundTint="@android:color/darker_gray"
+        android:background="@android:color/darker_gray"
+        android:textColor="@color/white"
+        android:fontFamily="@font/srotoneregular"
+        android:drawableRight="@drawable/icoldman"
+        android:padding="8dp"
+        android:textSize="18sp"
+        android:layout_marginTop="15dp"
+        android:id="@+id/textViewResult"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:gravity="center_horizontal"
+        android:textSize="20sp"
+        android:fontFamily="@font/srotoneregular"
+        android:text="Thiago de Aguiar da Silva"
+        android:layout_marginTop="150dp"
+        android:id="@+id/textViewNome"/>
+</LinearLayout>

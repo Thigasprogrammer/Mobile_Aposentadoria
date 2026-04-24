@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Aposenta</string>
+    <string name="hint_idade">Digite sua idade</string>
+    <string name="btn_calcular">Calcular</string>
+    <string name="nome_usuario">Thiago de Aguiar da Silva</string>
+
+</resources>
